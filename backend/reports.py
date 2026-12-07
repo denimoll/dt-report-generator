@@ -6,7 +6,7 @@ import os
 import re
 from datetime import datetime
 
-from docxtpl import DocxTemplate, RichText
+from docform import DocxTemplate, RichText
 from openpyxl import load_workbook
 from openpyxl.styles import Alignment
 
